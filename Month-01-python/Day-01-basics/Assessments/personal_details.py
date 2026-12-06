@@ -1,0 +1,15 @@
+print("     *****Personal Details*****")
+print("        -------------------")
+
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+office = input("Enter your office name: ")
+salary = float(input("Enter your salary: "))
+dob = input("Enter your date of birth (YYYY-MM-DD): ")
+
+print("     *****details*****")
+print("Name:", name)
+print("Age:", age)
+print("Office:", office)
+print("Salary:", salary)
+print("Date of Birth:", dob)
